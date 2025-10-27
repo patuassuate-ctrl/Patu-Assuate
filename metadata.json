@@ -1,0 +1,5 @@
+{
+  "name": "Pick Pulse Web",
+  "description": "A web-based social media feed application inspired by Facebook's layout, built with React and Tailwind CSS. It features posts, stories, reactions, comments, and a content composer.",
+  "requestFramePermissions": []
+}
